@@ -34,6 +34,7 @@ generation/logs/*
 # scripts/01_build_corpus.py
 classification/results/corpus/
 classification/results/*/corpus/
+classification/results/*/corpora/
 
 # Output of cleaning/clean_said_hat.py
 /data/

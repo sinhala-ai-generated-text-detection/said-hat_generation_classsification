@@ -17,4 +17,9 @@ step "stylometric effect sizes";        python3 scripts/07_stylometric_effect_si
 step "sentence-count ratio";            python3 scripts/08_sentence_ratio.py
 step "semantic similarity";             python3 scripts/09_semantic_similarity.py
 step "summary figures";                 python3 scripts/10_summary_figures.py
+step "artefact diagnostics";            python3 scripts/11_artifact_diagnostics.py
+step "ablation corpora";                python3 scripts/12_ablation_corpora.py
+step "ablation training";               python3 scripts/13_ablation_train.py
+step "ablation LR sweep";               python3 scripts/14_ablation_lr_sweep.py
+step "Task 2: attribution";             python3 scripts/15_attribution.py
 step "DONE"

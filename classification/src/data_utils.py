@@ -52,6 +52,17 @@ def load_corpus() -> pd.DataFrame:
     return df
 
 
+CORPUS_VERSIONS = ["raw", "normalized", "normalized_length_matched"]
+CORPORA_DIR = os.path.join(RESULTS, "corpora")
+
+
+def load_corpus_version(name: str) -> pd.DataFrame:
+    """One ablation corpus, built by scripts/12_ablation_corpora.py."""
+    df = pd.read_parquet(os.path.join(CORPORA_DIR, f"{name}.parquet"))
+    verify_pairing_and_splits(df)
+    return df
+
+
 def add_pair_generator(df: pd.DataFrame) -> pd.DataFrame:
     """Tag both rows of each pair with the generator of its AI member, so a pair can be
     held out by generator."""

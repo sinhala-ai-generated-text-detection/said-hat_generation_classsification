@@ -40,7 +40,7 @@ punctuation or sentence-based feature.
 ```
 classification/
 ├── src/          data loading, normalization, fine-tuning engine, stylometric features, bootstrap stats
-├── scripts/      01–09 below, plus run_all.sh
+├── scripts/      01–15 below, plus run_all.sh
 └── results/      one folder per script; each has a markdown report and CSV tables
 ```
 
@@ -58,6 +58,11 @@ classification/
 | `08_sentence_ratio.py` | Sentence- and word-count ratio of each paraphrase to its source | `results/dataset_eval/` |
 | `09_semantic_similarity.py` | LaBSE cosine and BERTScore between each AI text and its source (GPU) | `results/dataset_eval/` |
 | `10_summary_figures.py` | Summary figures: model comparison and held-out domain/generator transfer | `results/figures/` |
+| `11_artifact_diagnostics.py` | Single-feature ROC-AUC for surface features | `results/diagnostics/` |
+| `12_ablation_corpora.py` | Raw, normalized and length-matched corpora | `results/corpora/` (git-ignored) |
+| `13_ablation_train.py` | XLM-R and SinhalaBERTo on each of the three corpora | `results/ablation/` |
+| `14_ablation_lr_sweep.py` | SinhalaBERTo at every LR on each corpus | `results/ablation_lr_sweep/` |
+| `15_attribution.py` | Task 2: six encoders naming the generator. Written from the paper, not the original code; its docstring lists the assumed settings | `results/attribution/` |
 
 Output paths in the table are relative to `results/<version>/`.
 
