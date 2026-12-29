@@ -33,3 +33,7 @@ generation/logs/*
 # Classification: the normalized corpus is rebuilt from the Hugging Face dataset by
 # scripts/01_build_corpus.py
 classification/results/corpus/
+classification/results/*/corpus/
+
+# Output of cleaning/clean_said_hat.py
+/data/

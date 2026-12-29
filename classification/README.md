@@ -21,6 +21,17 @@ predictions depend on, and checks the pairing and split integrity. Splits are 70
 pair (6,294 / 1,350 / 1,350), so a human text and its AI partner always land in the same
 split.
 
+The scripts load dataset version `v3.0`, set by `HF_REVISION` in `src/data_utils.py`. `../cleaning/` rebuilds it from `v1.0`, the data as generated: first removing social media
+punctuation (which gives `v2.0`), then reducing other formatting clues:
+
+```
+python ../cleaning/clean_said_hat.py    # writes ../data/cleaned/ (uploads nothing)
+python ../cleaning/check_cleaned.py
+```
+
+Each version writes to its own folder, `results/<version>/`. The folders directly under
+`results/`, and the numbers below, were measured on `v2.0`.
+
 Social-media posts have no punctuation in either class. Keep this in mind for any
 punctuation or sentence-based feature.
 
@@ -47,6 +58,8 @@ classification/
 | `08_sentence_ratio.py` | Sentence- and word-count ratio of each paraphrase to its source | `results/dataset_eval/` |
 | `09_semantic_similarity.py` | LaBSE cosine and BERTScore between each AI text and its source (GPU) | `results/dataset_eval/` |
 | `10_summary_figures.py` | Summary figures: model comparison and held-out domain/generator transfer | `results/figures/` |
+
+Output paths in the table are relative to `results/<version>/`.
 
 Run from `classification/`:
 

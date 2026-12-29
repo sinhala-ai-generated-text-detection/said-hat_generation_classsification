@@ -46,6 +46,8 @@ LAT_PLACEHOLDER = "<LAT>"
 _SINHALA_BLOCK = re.compile(r"[඀-෿]")
 _LATIN_LETTER = re.compile(r"[A-Za-z]")
 _WORD_SPLIT = re.compile(r"(\s+)")  # keep whitespace so join is exact
+# sentence punctuation and closing marks at the end of a token, kept after <LAT>
+_TRAILING_PUNCT = re.compile(r"""[.,;:!?"'”’)\]]*$""")
 
 
 def _is_latin_token(tok: str) -> bool:
@@ -57,7 +59,8 @@ def _is_latin_token(tok: str) -> bool:
 
 
 def latin_to_placeholder(text: str) -> str:
-    """Replace every whitespace-delimited Latin-script token with <LAT>.
+    """Replace every whitespace-delimited Latin-script token with <LAT>, keeping its
+    trailing punctuation so sentence endings and commas survive.
 
     Preserves word count exactly: splitting on whitespace before and after
     yields the same number of non-whitespace tokens.
@@ -68,7 +71,7 @@ def latin_to_placeholder(text: str) -> str:
         if p == "" or p.isspace():
             out.append(p)
             continue
-        out.append(LAT_PLACEHOLDER if _is_latin_token(p) else p)
+        out.append(LAT_PLACEHOLDER + _TRAILING_PUNCT.search(p).group() if _is_latin_token(p) else p)
     return "".join(out)
 
 

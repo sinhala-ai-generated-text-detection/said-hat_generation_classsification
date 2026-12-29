@@ -6,10 +6,13 @@ import os
 import pandas as pd
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-RESULTS = os.path.join(ROOT, "results")
-CORPUS_PATH = os.path.join(RESULTS, "corpus", "said_hat_normalized.parquet")
-
 HF_DATASET = "said-sinhala-ai-dataset/said-hat"
+HF_REVISION = "v3.0"  # dataset version (cleaned; see ../cleaning/)
+
+# One results folder per dataset version: training skips runs already in runs.csv, so
+# sharing a folder would silently keep scores measured on another version.
+RESULTS = os.path.join(ROOT, "results", HF_REVISION)
+CORPUS_PATH = os.path.join(RESULTS, "corpus", "said_hat_normalized.parquet")
 
 MODELS = {
     "XLM-R base": "xlm-roberta-base",
@@ -28,7 +31,7 @@ def load_dataset_df(config: str = "default") -> pd.DataFrame:
     so it must not change."""
     from datasets import load_dataset
 
-    ds = load_dataset(HF_DATASET, config)
+    ds = load_dataset(HF_DATASET, config, revision=HF_REVISION)
     df = pd.concat([ds[s].to_pandas() for s in ("train", "validation", "test")], ignore_index=True)
     df["split"] = df["split"].replace({"validation": "dev"})
     split_rank = df.split.map({"train": 0, "dev": 1, "test": 2})
