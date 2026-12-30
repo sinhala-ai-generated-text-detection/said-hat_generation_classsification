@@ -1,0 +1,38 @@
+{
+  "lrcheck|XLM-R base|lr2e-05|seed42|wikipedia": {
+    "run_id": "lrcheck|XLM-R base|lr2e-05|seed42|wikipedia",
+    "model": "xlm-roberta-base",
+    "lr": 2e-05,
+    "seed": 42,
+    "epoch": 6.0,
+    "step": 1782,
+    "eval_loss": 0.38820311427116394,
+    "macro_f1": 0.8519989475480714,
+    "accuracy": 0.852,
+    "time": "2026-12-30 04:06:44"
+  },
+  "lrcheck|XLM-R base|lr3e-05|seed42|wikipedia": {
+    "run_id": "lrcheck|XLM-R base|lr3e-05|seed42|wikipedia",
+    "model": "xlm-roberta-base",
+    "lr": 3e-05,
+    "seed": 42,
+    "epoch": 6.0,
+    "step": 1782,
+    "eval_loss": 0.40767499804496765,
+    "macro_f1": 0.847947017983155,
+    "accuracy": 0.848,
+    "time": "2026-12-30 04:18:41"
+  },
+  "lrcheck|XLM-R base|lr5e-05|seed42|wikipedia": {
+    "run_id": "lrcheck|XLM-R base|lr5e-05|seed42|wikipedia",
+    "model": "xlm-roberta-base",
+    "lr": 5e-05,
+    "seed": 42,
+    "epoch": 1.0,
+    "step": 297,
+    "eval_loss": 0.6935499906539917,
+    "macro_f1": 0.3333333333333333,
+    "accuracy": 0.5,
+    "time": "2026-12-30 04:23:31"
+  }
+}

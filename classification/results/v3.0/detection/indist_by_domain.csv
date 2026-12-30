@@ -1,0 +1,13 @@
+Model,domain,macro_f1_mean,seed_std
+XLM-R base,news,0.9073,0.0001
+XLM-R base,social_media,0.7744,0.0383
+XLM-R base,wikipedia,0.8978,0.0071
+SinhalaBERTo,news,0.8429,0.0141
+SinhalaBERTo,social_media,0.7302,0.01
+SinhalaBERTo,wikipedia,0.8366,0.0099
+LaBSE,news,0.8956,0.0023
+LaBSE,social_media,0.8009,0.0065
+LaBSE,wikipedia,0.9019,0.0085
+SinBERT-large,news,0.857,0.0231
+SinBERT-large,social_media,0.7392,0.0206
+SinBERT-large,wikipedia,0.8252,0.0178

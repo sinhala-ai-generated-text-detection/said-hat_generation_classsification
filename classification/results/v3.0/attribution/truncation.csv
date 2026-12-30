@@ -1,0 +1,7 @@
+Model,share_over_512_tokens
+LaBSE,0.1179
+SinBERT-large,0.3911
+SinBERT-small,0.3911
+XLM-R,0.1339
+mBERT,0.0463
+MuRIL,0.0456

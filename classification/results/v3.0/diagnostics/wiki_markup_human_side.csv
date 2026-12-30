@@ -1,0 +1,4 @@
+domain,n_docs,n_with_markup,pct_with_markup,mean_markup_tokens
+news,1497,2,0.13,0.0013
+social_media,1500,0,0.0,0.0
+wikipedia,1500,7,0.47,0.0053

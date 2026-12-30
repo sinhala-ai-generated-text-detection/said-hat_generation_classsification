@@ -1,0 +1,4 @@
+domain,n,labse_cosine_mean,labse_cosine_std,bertscore_f1_mean,bertscore_f1_std
+news,897,0.9741,0.0243,0.9369,0.0297
+social_media,1500,0.9467,0.0371,0.9152,0.0276
+wikipedia,900,0.9621,0.0338,0.9102,0.0346

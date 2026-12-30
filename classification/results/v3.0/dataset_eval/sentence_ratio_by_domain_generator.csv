@@ -1,0 +1,10 @@
+domain,generator,n,sentence_ratio_mean,sentence_ratio_median,sentence_ratio_std,word_ratio_mean,word_ratio_median
+news,deepseek-v3,297,1.0965,1.0,1.5456,0.9215,0.9764
+news,gemini-2.5-pro,300,0.9871,1.0,0.4164,0.9638,0.9824
+news,gpt-4o,300,0.926,1.0,0.4171,0.7991,0.8573
+social_media,deepseek-v3,500,1.0,1.0,0.0,1.0644,1.0345
+social_media,gemini-2.5-pro,500,1.0,1.0,0.0,0.9965,1.0
+social_media,gpt-4o,500,1.0,1.0,0.0,0.9181,0.9221
+wikipedia,deepseek-v3,300,1.4717,1.0253,2.6868,1.0134,0.9991
+wikipedia,gemini-2.5-pro,300,1.5994,1.0,3.9211,1.1367,1.0601
+wikipedia,gpt-4o,300,1.1013,0.8182,2.5192,0.7251,0.7133

@@ -1,0 +1,5 @@
+Model,n_train_full,n_train_control,indist_full_mean_3seeds,indist_full_seed42,size_control_seed42,cost_of_less_data_vs_mean,mean_LODO_holdout_f1,mean_LODO_drop_vs_full
+LaBSE,6294,4500,0.8656,0.865,0.8281,0.0375,0.6685,0.1971
+SinBERT-large,6294,4500,0.808,0.7938,0.8142,-0.0062,0.6647,0.1433
+SinhalaBERTo,6294,4500,0.8031,0.8081,0.7813,0.0218,0.586,0.2171
+XLM-R base,6294,4500,0.8599,0.8444,0.8585,0.0014,0.6889,0.171

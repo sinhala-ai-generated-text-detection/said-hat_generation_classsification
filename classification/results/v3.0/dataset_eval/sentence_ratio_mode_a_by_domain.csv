@@ -1,0 +1,3 @@
+domain,n,sentence_ratio_mean,sentence_ratio_median,sentence_ratio_std,word_ratio_mean,word_ratio_median
+news,600,0.9793,1.0,0.5902,0.7955,0.7941
+wikipedia,600,0.8158,0.6364,1.1555,0.6495,0.6711

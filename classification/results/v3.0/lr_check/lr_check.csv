@@ -1,0 +1,4 @@
+Model,held_out,lr,dev_macro_f1,test_macro_f1
+XLM-R base,wikipedia,2e-05,0.852,0.8047
+XLM-R base,wikipedia,3e-05,0.8479,0.789
+XLM-R base,wikipedia,5e-05,0.3333,0.3333

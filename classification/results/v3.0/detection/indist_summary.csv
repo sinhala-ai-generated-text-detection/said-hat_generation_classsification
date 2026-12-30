@@ -1,0 +1,5 @@
+Model,lr,n_seeds,test_macro_f1_mean,seed_std,ci95_low,ci95_high,dev_macro_f1_mean
+XLM-R base,2e-05,3,0.8599,0.0146,0.8445,0.875,0.8683
+SinhalaBERTo,2e-05,3,0.8031,0.0058,0.786,0.8202,0.8137
+LaBSE,5e-05,3,0.8656,0.0016,0.8497,0.8807,0.8789
+SinBERT-large,2e-05,3,0.808,0.0124,0.7906,0.8251,0.8304

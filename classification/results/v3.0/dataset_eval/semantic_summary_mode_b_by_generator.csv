@@ -1,0 +1,4 @@
+generator,n,labse_cosine_mean,labse_cosine_std,bertscore_f1_mean,bertscore_f1_std
+deepseek-v3,1097,0.9634,0.0374,0.931,0.0341
+gemini-2.5-pro,1100,0.9623,0.0292,0.9188,0.0255
+gpt-4o,1100,0.9495,0.0364,0.9095,0.0322

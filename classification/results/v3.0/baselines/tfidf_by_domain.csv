@@ -1,0 +1,13 @@
+text,features,domain,test_macro_f1
+raw,word_1_2,news,0.9012
+raw,word_1_2,social_media,0.7506
+raw,word_1_2,wikipedia,0.8799
+raw,char_2_5,news,0.8889
+raw,char_2_5,social_media,0.753
+raw,char_2_5,wikipedia,0.8651
+normalized,word_1_2,news,0.895
+normalized,word_1_2,social_media,0.7548
+normalized,word_1_2,wikipedia,0.8872
+normalized,char_2_5,news,0.8909
+normalized,char_2_5,social_media,0.7597
+normalized,char_2_5,wikipedia,0.8627

@@ -1,0 +1,4 @@
+generation_mode,latin_char_ratio,latin_token_count,emoji_count,digit_count,date_pattern_count,has_wiki_markup,wiki_markup_token_count,punct_density,doc_len_words,doc_len_chars
+human,0.0071,3.7923,0.0305,21.042,1.501,0.002,0.0022,0.0796,217.4456,1425.3625
+mode_a,0.0015,0.5192,0.0017,1.5233,0.1733,0.0008,0.0008,0.1114,160.5417,1070.6767
+mode_b,0.003,1.1216,0.0027,11.5262,0.8753,0.0009,0.0012,0.0718,130.2666,850.9123

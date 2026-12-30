@@ -1,0 +1,5 @@
+text,features,C,dev_macro_f1,test_macro_f1,test_accuracy,test_roc_auc
+raw,word_1_2,100,0.857,0.8443,0.8444,0.9291
+raw,char_2_5,10,0.8385,0.836,0.8363,0.9237
+normalized,word_1_2,10,0.8539,0.8456,0.8459,0.9295
+normalized,char_2_5,10,0.843,0.8383,0.8385,0.9238

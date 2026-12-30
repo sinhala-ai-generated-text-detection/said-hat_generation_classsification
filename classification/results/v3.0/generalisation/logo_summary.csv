@@ -1,0 +1,13 @@
+Model,held_out_generator,lr,holdout_f1,indist_same_slice,drop,threshold,real
+LaBSE,deepseek-v3,5e-05,0.8025,0.8413,0.0388,0.0147,yes
+LaBSE,gemini-2.5-pro,5e-05,0.8466,0.8707,0.024,0.021,yes
+LaBSE,gpt-4o,5e-05,0.8118,0.8808,0.069,0.0032,yes
+SinBERT-large,deepseek-v3,2e-05,0.7919,0.7966,0.0047,0.0248,noise
+SinBERT-large,gemini-2.5-pro,2e-05,0.8213,0.821,-0.0004,0.0283,noise
+SinBERT-large,gpt-4o,2e-05,0.7685,0.8054,0.037,0.0308,yes
+SinhalaBERTo,deepseek-v3,2e-05,0.7384,0.7758,0.0374,0.035,yes
+SinhalaBERTo,gemini-2.5-pro,2e-05,0.7636,0.8326,0.0691,0.0142,yes
+SinhalaBERTo,gpt-4o,2e-05,0.7509,0.7991,0.0481,0.0116,yes
+XLM-R base,deepseek-v3,2e-05,0.7818,0.8381,0.0562,0.0292,yes
+XLM-R base,gemini-2.5-pro,2e-05,0.8576,0.8687,0.0111,0.0464,noise
+XLM-R base,gpt-4o,2e-05,0.7644,0.87,0.1056,0.0326,yes

@@ -1,0 +1,13 @@
+Model,lr,dev_macro_f1,epochs_used,best
+XLM-R base,2e-05,0.8717,9.0,True
+XLM-R base,3e-05,0.862,9.0,False
+XLM-R base,5e-05,0.3333,3.0,False
+SinhalaBERTo,2e-05,0.8163,5.0,True
+SinhalaBERTo,3e-05,0.8152,7.0,False
+SinhalaBERTo,5e-05,0.8156,5.0,False
+LaBSE,2e-05,0.8496,4.0,False
+LaBSE,3e-05,0.8474,4.0,False
+LaBSE,5e-05,0.8662,5.0,True
+SinBERT-large,2e-05,0.8439,6.0,True
+SinBERT-large,3e-05,0.8347,4.0,False
+SinBERT-large,5e-05,0.823,4.0,False
