@@ -38,3 +38,6 @@ classification/results/*/corpora/
 
 # Output of cleaning/clean_said_hat.py
 /data/
+
+# Run logs
+classification/results/**/*.log
